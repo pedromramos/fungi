@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "released_at": "2026-03-24",
+  "changelog": "Primeira versão pública — wizard de setup, retry automático de jobs",
+  "download": {
+    "linux-x64":  "https://fungi.app/releases/v0.1.0/fungi-agent-linux-x64",
+    "mac-arm64":  "https://fungi.app/releases/v0.1.0/fungi-agent-mac-arm64",
+    "windows":    "https://fungi.app/releases/v0.1.0/fungi-agent-windows.exe",
+    "linux-arm64":"https://fungi.app/releases/v0.1.0/fungi-agent-linux-arm64"
+  },
+  "checksums": "https://fungi.app/releases/v0.1.0/checksums.sha256",
+  "signature": "https://fungi.app/releases/v0.1.0/checksums.sha256.asc",
+  "pubkey":    "https://fungi.app/fungi-pubkey.asc"
+}
